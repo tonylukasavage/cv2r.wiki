@@ -1,0 +1,1 @@
+Join the CV2R crew in the [Discord](https://discord.gg/tuGjwHy) to discuss game play, races, and development of CV2R!
