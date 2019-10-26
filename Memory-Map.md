@@ -1,5 +1,12 @@
-001C - Currently loaded memory bank
-0026 - Game State (0-Active 1-Inventory 2-Pause)
+| Address(es) | Description | Details |
+|-------------|-------------|---------|
+| 001C | Currently loaded memory bank | |
+| 0026 | Game State | 0 - Active
+1 - Inventory
+2 - Pause |
+
+## not yet formatted
+
 0031 - Lives
 0033 - Index of selected inventory section
        00 - Quest items (Dracula parts and crystal)
