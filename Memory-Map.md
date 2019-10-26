@@ -30,6 +30,11 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>0022</td>
+      <td>Length of PPU instruction(s) to execute from the $700-$7FF range</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>0026</td>
       <td>Gameplay State</td>
       <td>
@@ -597,6 +602,49 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>047A</td>
+      <td>Post-ending screen transition state</td>
+      <td>
+        <ul>
+          <li>0x01 - ending text on screen</li>
+          <li>0x02 - Simon and text disappear</li>
+          <li>0x03 - Dracula's grave begins to rumble</li>
+          <li>0x04 - Dracula's hand starts rising from grave</li>
+          <li>0x07 - Dracula's hand rests on top of grave</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>047C</td>
+      <td>Countdown until next screen transition after final ending text (leading to Dracula rising)</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>047D</td>
+      <td>Y position of current ending text character</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>047F</td>
+      <td>X position of current ending text character</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0480</td>
+      <td>Countdown until next character on ending screen</td>
+      <td>
+        <ul>
+          <li>??? between each character</li>
+          <li>0x35 between each line of text</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>0482</td>
+      <td>Countdown until next ending screen</td>
+      <td>0x40 frames between screens</td>
+    </tr>
+    <tr>
       <td>04C2</td>
       <td>Set at 1 when up is pressed, set to 0 when down is pressed.</td>
       <td>&nbsp;</td>
@@ -625,6 +673,11 @@
       <td>0700-07FF</td>
       <td>PPU Instructions (See PPU Instruction format)</td>
       <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>C185</td>
+      <td>Address of subroutine responsible for bank switching</td>
+      <td>Set value $1C to the number of the bank then execute a JSR at the given address. If you want to set $1C based on the accumulator, subtract 2 from the RAM address, which will in turn set $1C to the value of the accumulator.</td>
     </tr>
   </tbody>
 </table>
