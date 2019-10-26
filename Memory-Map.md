@@ -346,7 +346,7 @@
     <tr>
       <td>0200-02FF</td>
       <td>OAM RAM</td>
-      <td>[PPU OAM explanation on nesdev.com](https://wiki.nesdev.com/w/index.php/PPU_OAM)</td>
+      <td><a href="https://wiki.nesdev.com/w/index.php/PPU_OAM">PPU OAM explanation on nesdev.com</a></td>
     </tr>
     <tr>
       <td>0300</td>
