@@ -33,6 +33,7 @@ The following is a breakdown of the proposed changes to item abilities for CV2R.
 | Cross | | |
 | Eyeball | When equipped, Simon can see items hidden in block, like books and sacred flame. Additionally, the item that merchants within town rooms are selling will be visible above the door to the room. |
 | Ring | When equipped, Simon takes no damage from marshes |
+| Fangs | Gives Simon bloodlust, giving him back HP when killing an enemy |
 | Dagger | |
 | Silver knife | |
 | Golden Knife | |
