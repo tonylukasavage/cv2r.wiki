@@ -170,18 +170,18 @@
     </tr>
     <tr>
       <td>0080</td>
-      <td>Current Hit Points (x8)</td>
+      <td>Current Hit Points</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
-      <td>0080</td>
-      <td>Maximum Hit Points (x8)</td>
+      <td>0081</td>
+      <td>Maximum Hit Points</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0082</td>
       <td>Sun flag (0=Day, 1=Night)</td>
-      <td>&nbsp;</td>
+      <td>MAY NOT BE ACCURATE</td>
     </tr>
     <tr>
       <td>0083</td>
