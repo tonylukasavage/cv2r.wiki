@@ -7,6 +7,24 @@
       <th>Details</th>
     </tr>
     <tr>
+      <td>0018</td>
+      <td>Game State</td>
+      <td>
+        <ul>
+          <li>0x00 - Black screen</li>
+          <li>0x01 - Start screen</li>
+          <li>0x04 - immediately follows state 0x0F when game is starting</li>
+          <li>0x05 - main gameplay state, immediately follows state 0x04</li>
+          <li>0x06 - after death, returns to 0x05</li>
+          <li>0x07 - continue screen</li>
+          <li>0x08 - game start/password screen, also password entry screen</li>
+          <li>0x0A - game ending screens</li>
+          <li>0x0E - after ending screen, just before transitioning back to start screen, followed by 0x00, then 0x01</li>
+          <li>0x0F - pressed start on game start screen</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>001C</td>
       <td>Currently loaded memory bank</td>
       <td>&nbsp;</td>
