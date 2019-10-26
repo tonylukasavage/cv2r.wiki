@@ -30,12 +30,17 @@ The following is a breakdown of the proposed changes to item abilities for CV2R.
 
 | Item | Description | 
 |------|-------------|
-| Cross | | |
+| Cross | Level up when acquired | 
+| Heart | In addition to ferry man to Brahm's, it doubles the hearts you pick up if equipped |
 | Eyeball | When equipped, Simon can see items hidden in block, like books and sacred flame. Additionally, the item that merchants within town rooms are selling will be visible above the door to the room. |
 | Ring | When equipped, Simon takes no damage from marshes |
 | Fangs | Gives Simon bloodlust, giving him back HP when killing an enemy |
 | Dagger | |
 | Silver knife | |
 | Golden Knife | |
-| Sacred Flame | |
-| Diamond | |
+| Sacred Flame | Tosses it at night transitions to day time |
+| Diamond | If equipped when talking to a merchant, the purchase is free, but you lose your diamond |
+
+## Crazy Ideas
+
+Throw a diamond through a sacred flame to clear all enemies on screen (costs XX hearts?)
