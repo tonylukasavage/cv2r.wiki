@@ -49,8 +49,14 @@
     </tr>
     <tr>
       <td>0037</td>
-      <td>D-Pad Pushing (00-Idle 01-Left FF-Right)</td>
-      <td>&nbsp;</td>
+      <td>D-Pad Pushing</td>
+      <td>
+        <ul>
+          <li>0 - Idle</li>
+          <li>1 - Left</li>
+          <li>FF - Right</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td>0046</td>
