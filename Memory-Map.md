@@ -1,18 +1,26 @@
 | Address(es) | Description | Details |
 |-------------|-------------|---------|
 | 001C | Currently loaded memory bank | |
-| 0026 | Game State | 0 - Active
-1 - Inventory
-2 - Pause |
+| 0026 | Game State | <ul><li>0 - Active</li><li>1 - Inventory (start)</li><li>2 - Pause (select)</li></ul> |
+| 0031 | Lives | |
+| 0033 | Selected Inventory Section | <ul><li>0 - Quest Items (Drac parts and crystal)</li><li>1 - Weapons, laurels, garlic</li></ul> |
+| 003D | Map pointer (low byte) | |
+| 003E | Map pointer (high byte) | |
+| 0037 | D-Pad Flag | <ul></ul> |
+
+<table>
+  <tbody>
+    <tr>
+      <th>Address(es)</th>
+      <th>Description</th>
+      <th>Details</th>
+    </tr>
+
+  </tbody>
+</table>
 
 ## not yet formatted
 
-0031 - Lives
-0033 - Index of selected inventory section
-       00 - Quest items (Dracula parts and crystal)
-       01 - Weapons, laurels, and garlic
-003D - Map Value 1
-003E - Map Value 2
 0037 - D-Pad Pushing (00-Idle 01-Left FF-Right)
 0046 - Experience: 99XX
 0047 - Experience: XX99
