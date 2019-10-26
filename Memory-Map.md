@@ -31,7 +31,7 @@
     </tr>
     <tr>
       <td>0026</td>
-      <td>Game State</td>
+      <td>Gameplay State</td>
       <td>
         <ul>
           <li>0 - Game Active</li>
