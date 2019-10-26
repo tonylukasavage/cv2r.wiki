@@ -13,8 +13,14 @@
     </tr>
     <tr>
       <td>0026</td>
-      <td>Game State (0-Active 1-Inventory 2-Pause)</td>
-      <td>&nbsp;</td>
+      <td>Game State</td>
+      <td>
+        <ul>
+          <li>0 - Game Active</li>
+          <li>1 - Inventory (start)</li>
+          <li>2 - Pause (select)</li>
+        </ul>
+      </td>
     </tr>
     <tr>
       <td>0031</td>
