@@ -51,6 +51,9 @@ json.forEach(elem => {
     html += `
         </ul>
       </td>`;
+  } else {
+    html += `
+      <td>&nbsp;</td>`;
   }
 
   html += `

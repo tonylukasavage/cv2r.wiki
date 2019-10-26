@@ -9,22 +9,27 @@
     <tr>
       <td>0037</td>
       <td>D-Pad Pushing (00-Idle 01-Left FF-Right)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0046</td>
       <td>Experience: 99XX</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0047</td>
       <td>Experience: XX99</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0048</td>
       <td>Hearts: 99XX</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0049</td>
       <td>Hearts: XX99</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>004A</td>
@@ -45,10 +50,12 @@
     <tr>
       <td>004C</td>
       <td>Laurels</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>004D</td>
       <td>Garlic</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>004F</td>
@@ -67,34 +74,42 @@
     <tr>
       <td>0058</td>
       <td>Map X Chunk</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0059</td>
       <td>Map X Position</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>006A</td>
       <td>Simon Y Position</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>006D</td>
       <td>Simon X Delta</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0077</td>
       <td>Dialog writing text row</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0078</td>
       <td>Dialog writing text column</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>007B</td>
       <td>Dialog text timeout until next letter.</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>007C</td>
       <td>Dialog text memory offset</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>007D</td>
@@ -109,42 +124,52 @@
     <tr>
       <td>0080</td>
       <td>Current Hit Points (x8)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0080</td>
       <td>Maximum Hit Points (x8)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0082</td>
       <td>Sun flag (0=Day, 1=Night)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0083</td>
       <td>Game Time (Days)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0084</td>
       <td>Game Time (Seconds)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0085</td>
       <td>Game Time (Minutes)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0086</td>
       <td>Game Time (Hours) (6-17 Day time, 18-5 Night time)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0087</td>
       <td>Counter for day/night palette shift.</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0088</td>
       <td>Counter for day/night palette shift.</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>008B</td>
       <td>Level</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0090</td>
@@ -194,166 +219,207 @@
     <tr>
       <td>00AE</td>
       <td>Pulse sound effect enable (0 or 1)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00AF</td>
       <td>Noise sound effect enable (0 or 1)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00B4</td>
       <td>Pulse sound effect id</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00B5</td>
       <td>Noise sound effect id</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00BA</td>
       <td>Pulse sound effect pointer (low byte)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00BB</td>
       <td>Noise sound effect pointer (low byte)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00C0</td>
       <td>Pulse sound effect pointer (high byte)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00C1</td>
       <td>Noise sound effect pointer (high byte)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00C6</td>
       <td>Pulse sound effect enable (0 or 1)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00C7</td>
       <td>Noise sound effect enable (0 or 1)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00FC</td>
       <td>PPU_SCROLL (y-axis)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00FD</td>
       <td>PPU_SCROLL (x-axis)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00FE</td>
       <td>PPU_MASK</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>00FF</td>
       <td>PPU_CONTROL</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0110-0150</td>
       <td>Music</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0197</td>
       <td>Laurels effect countdown (laurels active if value greater than 0)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0300</td>
       <td>Simon Sprite Frame</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0303-0305</td>
       <td>Weapon Frame</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0306-030B</td>
       <td>Object Frame</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0318-031D</td>
       <td>Object Palette</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0324</td>
       <td>Simon Y Pos on Screen</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0327-0329</td>
       <td>Weapon Y</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>032A-032F</td>
       <td>Object Y</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0336</td>
       <td>Simon Jumping Work (Y subpixel for floor drops)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0339-033B</td>
       <td>Weapon Work 1?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>033C</td>
       <td>Object Work ?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0348</td>
       <td>Simon X Pos on Screen</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>034B-034D</td>
       <td>Weapon X</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>034E-0353</td>
       <td>Object X</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0360</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>036C</td>
       <td>Simon Y Delta</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>036F-0371</td>
       <td>Weapon Y Delta (Signed)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0372-0377</td>
       <td>Object Y Delta (Signed)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>037E</td>
       <td>Object Work ?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0381-0383</td>
       <td>Weapon Work 2?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0384</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0393-0395</td>
       <td>Weapon X Delta (Signed)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0396-039B</td>
       <td>Object X Delta (Signed)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>03B5</td>
       <td>When not zero, trigger simon whipping animation</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>03B7-03B9</td>
       <td>Weapon Index (See List)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>03BA-03BF</td>
       <td>Object Index (See List)</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>03D8</td>
@@ -378,26 +444,32 @@
     <tr>
       <td>03DB-03DD</td>
       <td>Weapon Flags</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0402-0407</td>
       <td>Object Frame</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>040E</td>
       <td>Movement flag? (00</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0420</td>
       <td>Simon Sprite Mirroring</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0423-0425</td>
       <td>Weapon Sprite Mirroring</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0426-042B</td>
       <td>Object Sprite Mirroring</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0434</td>
@@ -427,50 +499,62 @@
     <tr>
       <td>0446</td>
       <td>Jumping Flag</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0447-0449</td>
       <td>Weapon Flags</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>044A</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0457</td>
       <td>Delay between next whip.</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>045C</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>046E</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>04C2</td>
       <td>Set at 1 when up is pressed, set to 0 when down is pressed.</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>04C5-04C7</td>
       <td>Weapon State</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>04C8-04CD</td>
       <td>Object Hit Points / OR</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>04DA</td>
       <td>Object Work?</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>04F8</td>
       <td>Invulnerable Timeout</td>
+      <td>&nbsp;</td>
     </tr>
     <tr>
       <td>0700-07FF</td>
       <td>PPU Instructions (See PPU Instruction format)</td>
+      <td>&nbsp;</td>
     </tr>
   </tbody>
 </table>
