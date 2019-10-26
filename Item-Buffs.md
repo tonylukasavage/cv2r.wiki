@@ -1,0 +1,23 @@
+The following is a breakdown of all items Simon can acquire and the various abilities they can give him in Vanilla CV2.
+
+| Item | Description | 
+|------|-------------|
+| Silk Bag | Allows Simon to hold up to 8 laurels/garlic instead of 4 |
+| Cross | | |
+| Rib | When equipped, Simon holds a shield when not whipping or moving on the ground |
+| Heart | When equipped, the ferry man at Dead River will take Simon to Brahm's Mansion instead of Alba |
+| Eyeball | When equipped, Simon can see items hidden in block, like books and sacred flame |
+| Nail | When equipped, Simon can break breakable blocks with his whip |
+| Ring | |
+| White Crystal | Simon can see invisible blocks in Berkeley |
+| Blue Crystal | Simon can drain the lake before Rover |
+| Red Crystal | Simon can summon the tornado at Deborah Cliff. Simon can drain lake to left of Bodley. |
+| Dagger | |
+| Silver knife | |
+| Golden Knife | |
+| Holy water | It can break breakable blocks |
+| Sacred Flame | |
+| Diamond | |
+| Oak Stake | It can break open mansion orbs |
+| Laurels | When used gives Simon temporary invulnerability  |
+| garlic | When used in specific locations, it summons secret merchants (Storgoi Graceyard and Camilla Cemetery |
