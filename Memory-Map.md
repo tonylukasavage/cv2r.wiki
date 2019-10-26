@@ -344,6 +344,11 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>0200-02FF</td>
+      <td>OAM RAM</td>
+      <td>[PPU OAM explanation on nesdev.com](https://wiki.nesdev.com/w/index.php/PPU_OAM)</td>
+    </tr>
+    <tr>
       <td>0300</td>
       <td>Simon Sprite Frame</td>
       <td>&nbsp;</td>
