@@ -1,3 +1,5 @@
+## Vanilla CV2 Item Abilities
+
 The following is a breakdown of all items Simon can acquire and the various abilities they can give him in Vanilla CV2.
 
 | Item | Description | 
@@ -21,3 +23,18 @@ The following is a breakdown of all items Simon can acquire and the various abil
 | Oak Stake | It can break open mansion orbs |
 | Laurels | When used gives Simon temporary invulnerability  |
 | garlic | When used in specific locations, it summons secret merchants (Storigoi Graveyard and Camilla Cemetery) |
+
+## CV2R Item Abilities
+
+The following is a breakdown of the proposed changes to item abilities for CV2R. It lists only deviations from the vanilla listing, not every single item, to be highlight the changes.
+
+| Item | Description | 
+|------|-------------|
+| Cross | | |
+| Eyeball | When equipped, Simon can see items hidden in block, like books and sacred flame. Additionally,  |
+| Ring | When equipped, Simon takes no damage from marshes |
+| Dagger | |
+| Silver knife | |
+| Golden Knife | |
+| Sacred Flame | |
+| Diamond | |
