@@ -20,4 +20,4 @@ The following is a breakdown of all items Simon can acquire and the various abil
 | Diamond | |
 | Oak Stake | It can break open mansion orbs |
 | Laurels | When used gives Simon temporary invulnerability  |
-| garlic | When used in specific locations, it summons secret merchants (Storgoi Graceyard and Camilla Cemetery |
+| garlic | When used in specific locations, it summons secret merchants (Storigoi Graveyard and Camilla Cemetery) |
