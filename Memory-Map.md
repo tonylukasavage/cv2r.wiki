@@ -7,6 +7,41 @@
       <th>Details</th>
     </tr>
     <tr>
+      <td>001C</td>
+      <td>Currently loaded memory bank</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0026</td>
+      <td>Game State (0-Active 1-Inventory 2-Pause)</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0031</td>
+      <td>Lives</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0033</td>
+      <td>Index of selected inventory section</td>
+      <td>
+        <ul>
+          <li>00 - Quest items (Dracula parts and crystal)</li>
+          <li>01 - Weapons, laurels, and garlic</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td>003D</td>
+      <td>Map Value 1</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>003E</td>
+      <td>Map Value 2</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>0037</td>
       <td>D-Pad Pushing (00-Idle 01-Left FF-Right)</td>
       <td>&nbsp;</td>
