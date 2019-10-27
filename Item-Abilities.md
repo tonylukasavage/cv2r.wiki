@@ -56,4 +56,4 @@ The following is a breakdown of the proposed changes to item abilities for CV2R.
 
 ## Crazy Ideas
 
-Throw a diamond through a sacred flame to clear all enemies on screen (costs XX hearts?)
+* Throw a diamond through a sacred flame to clear all enemies on screen (costs XX hearts?)
