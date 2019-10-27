@@ -41,13 +41,13 @@ The following is a breakdown of the proposed changes to item abilities for CV2R.
 * Fangs
   * Bloodlust: Simon gains back HP when he kills an enemy
 * Dagger
-  * <NONE>
+  * NONE
 * Silver Knife
   * 1/2 damage
   * Chance to survive a fatal blow
   * Chance of a doing critical damage
 * Golden Knife
-  * <NONE>
+  * NONE
 * Sacred Flame
   * Mansions are in Paint It Black mode until you throw a sacred flame
 * Diamond
