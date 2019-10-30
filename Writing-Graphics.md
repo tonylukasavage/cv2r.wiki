@@ -12,6 +12,8 @@ Writing background tiles to the screen happens at the beginning of every frame. 
 | 4 - N | Byte(s) to write to [PPU_DATA](https://wiki.nesdev.com/w/index.php/PPU_registers#PPUDATA) | "Bytes" here refers to the tile id referred to in the PPU viewer. You can write any number of consecutive bytes to PPU_DATA here, and the PPU_ADDRESS pointer will be incremented by 1 on every write.  |
 | N + 1 | The byte `0xFF` is written to indicate the end of a PPU instruction. | |
 
+In addition, one final step is necessary to actually execute the instructions. CV2 requires that the length of all PPU instructions you intend to execute is stored at `$22`. Without this value set, no instructions will be executed.
+
 ### example
 
 As an example, if we wanted to write to the PPU address `0x2030` a holy water icon followed by the string of characters `BSAC`, the instruction would look like this:
@@ -29,3 +31,5 @@ As an example, if we wanted to write to the PPU address `0x2030` a holy water ic
 |  +---------------------- high byte of PPU_ADDRESS
 +------------------------- PPU_CONTROL value 
 ```
+
+And to complete the instruction, the value `9` would be written to `$22`, to indicate that there are 9 bytes of PPU instructions to be processed on the next frame.
