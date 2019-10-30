@@ -39,9 +39,9 @@
       <td>Gameplay State</td>
       <td>
         <ul>
-          <li>0 - Game Active</li>
-          <li>1 - Inventory (start)</li>
-          <li>2 - Pause (select)</li>
+          <li>0x00 - Game Active</li>
+          <li>0x01 - Inventory (start)</li>
+          <li>0x02 - Pause (select)</li>
         </ul>
       </td>
     </tr>
@@ -55,8 +55,8 @@
       <td>Index of selected inventory section</td>
       <td>
         <ul>
-          <li>00 - Quest items (Dracula parts and crystal)</li>
-          <li>01 - Weapons, laurels, and garlic</li>
+          <li>0x00 - Quest items (Dracula parts and crystal)</li>
+          <li>0x01 - Weapons, laurels, and garlic</li>
         </ul>
       </td>
     </tr>
@@ -75,9 +75,9 @@
       <td>D-Pad Pushing</td>
       <td>
         <ul>
-          <li>0 - Idle</li>
-          <li>1 - Left</li>
-          <li>FF - Right</li>
+          <li>0x00 - Idle</li>
+          <li>0x01 - Left</li>
+          <li>0xFF - Right</li>
         </ul>
       </td>
     </tr>
@@ -106,14 +106,13 @@
       <td>Weapon Bit Flag</td>
       <td>
         <ul>
-          <li>01 - Dagger</li>
-          <li>02 - Silver Dagger</li>
-          <li>03 - Golden Knife</li>
-          <li>04 - Holy Water</li>
-          <li>05 - Crystal</li>
-          <li>06 - Sacred Flame</li>
-          <li>07 - Oak Stake</li>
-          <li>08 - Nothing</li>
+          <li>0x01 - Dagger</li>
+          <li>0x02 - Silver Dagger</li>
+          <li>0x04 - Golden Knife</li>
+          <li>0x08 - Holy Water</li>
+          <li>0x10 - Crystal</li>
+          <li>0x20 - Sacred Flame</li>
+          <li>0x40 - Oak Stake</li>
         </ul>
       </td>
     </tr>
