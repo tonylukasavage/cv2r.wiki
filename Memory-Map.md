@@ -141,6 +141,11 @@
       </td>
     </tr>
     <tr>
+      <td>0056</td>
+      <td>y scroll</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>0058</td>
       <td>Map X Chunk</td>
       <td>&nbsp;</td>
