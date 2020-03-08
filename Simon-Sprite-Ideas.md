@@ -6,7 +6,6 @@
 * Billy (Double Dragon)
 * Luke Skywalker (Star Wars)
 * Peach/Luigi (SMB2)
-* Pit (Kid Icarus)
 * Steve Harmann (Shatterhand)
 * Rampage
 * Robocop
@@ -26,5 +25,6 @@
 * Karnov
 * Link (Zelda 2)
 * Mario (SMB1)
+* Pit (Kid Icarus)
 * Samus (no suit)
 * Simon Claus
