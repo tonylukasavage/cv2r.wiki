@@ -4,7 +4,6 @@
 * Bang (Clash at Demonhead)
 * Bill Rizer & Lance Bean (Contra)
 * Billy (Double Dragon)
-* Karnov
 * Luke Skywalker (Star Wars)
 * Peach/Luigi (SMB2)
 * Pit (Kid Icarus)
@@ -24,6 +23,7 @@
 
 * Ghost Simon
 * Hero (Crystalis)
+* Karnov
 * Link (Zelda 2)
 * Mario (SMB1)
 * Samus (no suit)
