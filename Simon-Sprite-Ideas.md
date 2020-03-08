@@ -4,7 +4,6 @@
 * Bang (Clash at Demonhead)
 * Bill Rizer & Lance Bean (Contra)
 * Billy (Double Dragon)
-* Hero (Crystalis)
 * Karnov
 * Luke Skywalker (Star Wars)
 * Peach/Luigi (SMB2)
@@ -23,6 +22,9 @@
 
 ## DONE
 
+* Ghost Simon
+* Hero (Crystalis)
 * Link (Zelda 2)
+* Mario (SMB1)
 * Samus (no suit)
 * Simon Claus
