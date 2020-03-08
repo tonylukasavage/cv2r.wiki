@@ -10,7 +10,6 @@
 * Rampage
 * Robocop
 * Rygar
-* Ryu Hayabusa (Ninja Gaiden)
 * Samus (power suit)
 * Simon (CV1)
 * Snake Eyes (G.I. Joe)
@@ -26,5 +25,6 @@
 * Link (Zelda 2)
 * Mario (SMB1)
 * Pit (Kid Icarus)
+* Ryu Hayabusa (Ninja Gaiden)
 * Samus (no suit)
 * Simon Claus
