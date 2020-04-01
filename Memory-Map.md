@@ -129,7 +129,7 @@
     <tr>
       <td>004E</td>
       <td>Area prior to entering a door</td>
-      <td>&nbsp;</td>
+      <td>saves value at $50</td>
     </tr>
     <tr>
       <td>004F</td>
