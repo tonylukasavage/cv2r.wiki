@@ -127,6 +127,11 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>004E</td>
+      <td>Area prior to entering a door</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>004F</td>
       <td>Index of quest item selected in inventory</td>
       <td>
@@ -152,7 +157,7 @@
     </tr>
     <tr>
       <td>0056</td>
-      <td>Simon y position relative to map (lowbyte)</td>
+      <td>Simon y position relative to map (low byte)</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
@@ -611,9 +616,19 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>0458</td>
+      <td>Simon x position relative to map prior to entering a door (low byte)</td>
+      <td>saves the value at $53</td>
+    </tr>
+    <tr>
       <td>045C</td>
       <td>Object Work?</td>
       <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>046A</td>
+      <td>Simon x position relative to map prior to entering a door (high byte)</td>
+      <td>saves the value at $54</td>
     </tr>
     <tr>
       <td>046E</td>
@@ -635,8 +650,13 @@
     </tr>
     <tr>
       <td>047C</td>
-      <td>Countdown until next screen transition after final ending text (leading to Dracula rising)</td>
-      <td>&nbsp;</td>
+      <td>
+        <ul>
+          <li>Simon y position relative to map prior to entering a door (low byte)</li>
+          <li>Countdown until next screen transition after final ending text (leading to Dracula rising)</li>
+        </ul>
+      </td>
+      <td>When used for y position, it saves the value at $56</td>
     </tr>
     <tr>
       <td>047D</td>
@@ -662,6 +682,21 @@
       <td>0482</td>
       <td>Countdown until next ending screen</td>
       <td>0x40 frames between screens</td>
+    </tr>
+    <tr>
+      <td>048E</td>
+      <td>Simon y position relative to map prior to entering a door (high byte)</td>
+      <td>saves the value at $57</td>
+    </tr>
+    <tr>
+      <td>04A0</td>
+      <td>Simon x position on screen prior to entering a door</td>
+      <td>saves the value at $348</td>
+    </tr>
+    <tr>
+      <td>04B2</td>
+      <td>Simon y position on screen prior to entering a door</td>
+      <td>saves the value at $324</td>
     </tr>
     <tr>
       <td>04C2</td>
