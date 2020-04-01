@@ -141,8 +141,23 @@
       </td>
     </tr>
     <tr>
+      <td>0053</td>
+      <td>Simon x position relative to map (low byte)</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0054</td>
+      <td>Simon x position relative to map (high byte)</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>0056</td>
-      <td>y scroll</td>
+      <td>Simon y position relative to map (lowbyte)</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>0057</td>
+      <td>Simon y position relative to map (high byte)</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
