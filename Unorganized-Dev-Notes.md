@@ -118,6 +118,7 @@ We use SRAM values ($6000-$7FFF) to track progressive whip and crystal upgrades 
 | $6030-$6031 | Death count |
 | $6032-$6033 | Kill count |
 | $6034-$6035 | Hearts picked up |
+| $6100 | Stores objset ($30) when entering a door, used for door rando |
 
 ### dialog text
 
