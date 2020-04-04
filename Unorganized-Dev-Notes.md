@@ -108,6 +108,7 @@ We use SRAM values ($6000-$7FFF) to track progressive whip and crystal upgrades 
 | memory | usage |
 |--------|-------|
 | $6000  | Temporary variable used to store original X register when loading the correct (with respect to progression) crystal sale icon for merchants |
+| $6006  | Diamond warp patch flag, set to $FF if enabled |
 | $6007 - $600B | Used for warp  |
 | $600C  | Used by is-checked. A value of 1 means the current actor has already been checked. 0 means it has not and an item can still be acquired. |
 | $600D  | Temporary variable used to store original memory bank when bank switching is necessary, specifically in the game state checks for jovah warp and inventory deselect |
@@ -118,7 +119,7 @@ We use SRAM values ($6000-$7FFF) to track progressive whip and crystal upgrades 
 | $6030-$6031 | Death count |
 | $6032-$6033 | Kill count |
 | $6034-$6035 | Hearts picked up |
-| $6100 | Stores objset ($30) when entering a door, used for door rando |
+| $6100 | Stores objset ($30) when entering a door, used for door rando. Value is $FF when not set. |
 
 ### dialog text
 
