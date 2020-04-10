@@ -81,4 +81,8 @@ This is likely not optimal, but I just want to make sure it's beatable. I will l
 6. Get blue crystal from `Camilla Cemetery` garlic merchant. **(heart,BC,HW,garlic)**
 7. Enter `Brahm's Mansion - Door` to go to `Ondol - Morning Star Room` to buy oak stake from merchant. **(heart,BC,HW,stake,garlic)**
 8. Enter `Aljiba - Laurels Door` to go to `Berkeley Mansion`. Get red crystal from merchant and nail from orb. **(heart,nail,RC,HW,garlic)** 
-9. 
+9. Get magic cross from white crystal merchant in Jova. **(cross,heart,nail,RC,HW,garlic)**
+10. Enter `Bodley Mansion - Door` to go to `Veros - Dagger Room` and buy ring from merchant. **(cross,heart,nail,ring,RC,HW,garlic)**
+11. Enter `Alba - Church door` to go to `Alba - Garlic Room` and buy rib from merchant. **(cross,rib,heart,nail,ring,RC,HW,garlic)**
+12. Enter `Doina - Church Door` to go to `Doina - Laurels Room` and buy eyeball from merchant. **(cross,rib,heart,eyeball,nail,ring,RC,HW,garlic)**
+13. GO MODE!!!
