@@ -88,19 +88,3 @@ step | action | inventory
 11 | Enter `Alba - Church door` to go to `Alba - Garlic Room` and buy rib from merchant. | magic cross, rib, heart, nail, ring, red crystal, holy water, oak stake, garlic
 12 | Enter `Doina - Church Door` to go to `Doina - Laurels Room` and buy eyeball from merchant. | magic cross, rib, heart, eyeball, nail, ring, red crystal, holy water, oak stake, garlic
 13 | GO MODE! | 
-
-
-
-1. Get heart from crystal dude in `Aljiba`. **(heart)**
-2. Enter `Brahm's Mansion - Door` to go to `Ondol - Morning Star Room` to buy oak stake from merchant. **(heart,stake)**
-3. Exit `Ondol - Morning Star Room` to go to `Brahm's Mansion - Door`. Go pick up white crystal from Diamond Dude. **(heart,WC,stake)**
-4. Enter `Jova - Thorn Whip Door` to go to `Rover Mansion`. Use oak stake on orb to get holy water. **(heart,WC,HW)** 
-5. Get garlic from `Dabi's Path`. **(heart,WC,HW,garlic)**
-6. Get blue crystal from `Camilla Cemetery` garlic merchant. **(heart,BC,HW,garlic)**
-7. Enter `Brahm's Mansion - Door` to go to `Ondol - Morning Star Room` to buy oak stake from merchant. **(heart,BC,HW,stake,garlic)**
-8. Enter `Aljiba - Laurels Door` to go to `Berkeley Mansion`. Get red crystal from merchant and nail from orb. **(heart,nail,RC,HW,garlic)** 
-9. Get magic cross from white crystal merchant in Jova. **(cross,heart,nail,RC,HW,garlic)**
-10. Enter `Bodley Mansion - Door` to go to `Veros - Dagger Room` and buy ring from merchant. **(cross,heart,nail,ring,RC,HW,garlic)**
-11. Enter `Alba - Church door` to go to `Alba - Garlic Room` and buy rib from merchant. **(cross,rib,heart,nail,ring,RC,HW,garlic)**
-12. Enter `Doina - Church Door` to go to `Doina - Laurels Room` and buy eyeball from merchant. **(cross,rib,heart,eyeball,nail,ring,RC,HW,garlic)**
-13. GO MODE!!!
