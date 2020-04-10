@@ -2,8 +2,8 @@ This is a quick doc to verify the very first generation of door rando.
 
 ## Door Randomization
 
-| Door                          | New Location |
-|-------------------------------|--------------|
+| Door                          | New Location 
+|-------------------------------|--------------
 | Jova - Thorn Whip Door        | Rover Mansion - Part 1
 | Jova - Church Door            | Doina - GET BACK! Lady Room
 | Jova - Holy Water Door        | Laruba Mansion - Part 1
