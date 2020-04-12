@@ -1,6 +1,11 @@
 Music for a screen is set on transition, entering a mansion door, dying, or hitting an orb with an oak stake. The music function is at the RAM address `07:C118`. Passing a specific value as the accumulator into that function sets the music that will be played for a particular scene.
 
-Music function: `07:C118`
+A naive example code to start the Dracula Fight music would be:
+
+```
+STA #$4D
+JSR $C118
+```
 
 Song | Accumulator 
 -----|------------
