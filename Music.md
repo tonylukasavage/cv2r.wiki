@@ -13,4 +13,4 @@ Castlevania | 0x49
 Dracula Flame | 0x32
 Dracula Fight | 0x4D
 Ending | 0x59
-Dracula Rising | 0x6
+Dracula Rising | 0x06
