@@ -224,7 +224,8 @@
  07:EEA8:BD 82 8B  LDA $8B82,X @ $8BF2 = #$BF
  07:EEAB:85 00     STA $0000 = #$BF
  07:EEAD:BD 83 8B  LDA $8B83,X @ $8BF3 = #$92
- 07:EEB0:85 01     STA $0001 = #$92</pre></td>
+ 07:EEB0:85 01     STA $0001 = #$92</pre>
+where $92BF points to dialog text in memory</td>
     </tr>
     <tr>
       <td>0080</td>
