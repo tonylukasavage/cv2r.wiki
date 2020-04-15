@@ -217,7 +217,12 @@
     </tr>
     <tr>
       <td>007F</td>
-      <td>Offset for dialog text pointer</td>
+      <td>
+        <ul>
+          <li>Actor identifier, used in conjunction with objset, area, and submap to get unique id</li>
+          <li>Offset for dialog text pointer</li>
+        </ul>
+      </td>
       <td><pre> 07:EEA4:A5 7F     LDA $007F = #$38
  07:EEA6:0A        ASL
  07:EEA7:AA        TAX
