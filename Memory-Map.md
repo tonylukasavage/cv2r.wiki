@@ -216,6 +216,17 @@
       </td>
     </tr>
     <tr>
+      <td>007F</td>
+      <td>Offset for dialog text pointer</td>
+      <td><pre> 07:EEA4:A5 7F     LDA $007F = #$38
+ 07:EEA6:0A        ASL
+ 07:EEA7:AA        TAX
+ 07:EEA8:BD 82 8B  LDA $8B82,X @ $8BF2 = #$BF
+ 07:EEAB:85 00     STA $0000 = #$BF
+ 07:EEAD:BD 83 8B  LDA $8B83,X @ $8BF3 = #$92
+ 07:EEB0:85 01     STA $0001 = #$92</pre></td>
+    </tr>
+    <tr>
       <td>0080</td>
       <td>Current Hit Points</td>
       <td>&nbsp;</td>
