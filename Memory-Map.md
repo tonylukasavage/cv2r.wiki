@@ -378,6 +378,23 @@ where $92BF points to dialog text in memory</td>
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>00F1</td>
+      <td>Gamepad input mask</td>
+      <td>
+        <ul>
+          <li>00 - no input</li>
+          <li>01 - right</li>
+          <li>02 - left</li>
+          <li>04 - down</li>
+          <li>08 - up</li>
+          <li>10 - start button</li>
+          <li>20 - select button</li>
+          <li>40 - B button</li>
+          <li>80 - A button</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
       <td>00FC</td>
       <td>PPU_SCROLL (y-axis)</td>
       <td>&nbsp;</td>
