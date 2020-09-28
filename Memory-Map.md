@@ -750,5 +750,30 @@ where $92BF points to dialog text in memory</td>
       <td>Address of subroutine responsible for bank switching</td>
       <td>Set value $1C to the number of the bank then execute a JSR at the given address. If you want to set $1C based on the accumulator, subtract 2 from the RAM address, which will in turn set $1C to the value of the accumulator.</td>
     </tr>
+    <tr>
+      <td>8BE2</td>
+      <td>Whip damage (leather)</td>
+      <td>0x01</td>
+    </tr>
+    <tr>
+      <td>8BE3</td>
+      <td>Whip damage (thorn)</td>
+      <td>0x02</td>
+    </tr>
+    <tr>
+      <td>8BE4</td>
+      <td>Whip damage (chain)</td>
+      <td>0x04</td>
+    </tr>
+    <tr>
+      <td>8BE5</td>
+      <td>Whip damage (morning star)</td>
+      <td>0x08</td>
+    </tr>
+    <tr>
+      <td>8BE6</td>
+      <td>Whip damage (flame)</td>
+      <td>0x0F</td>
+    </tr>
   </tbody>
 </table>
