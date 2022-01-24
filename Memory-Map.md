@@ -188,6 +188,16 @@
       <td>&nbsp;</td>
     </tr>
     <tr>
+      <td>005E</td>
+      <td>Temp variable for low byte of nametable position</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
+      <td>005F</td>
+      <td>Temp variable for high byte of nametable position</td>
+      <td>&nbsp;</td>
+    </tr>
+    <tr>
       <td>006A</td>
       <td>Simon Y Position</td>
       <td>&nbsp;</td>
