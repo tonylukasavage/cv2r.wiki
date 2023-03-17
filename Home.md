@@ -17,9 +17,9 @@ The [core cv2r repository](https://github.com/BloodSweatAndCode/cv2r) and the [c
 * Core Javascript code that handles all the randomization, tooling, and patch management
 * 6502 Assembly coding for the contents of the patches that modify game functionality
 * NES architecture knowledge to improve my spotty design of the patch system
-* Pixel art work to create new sprites for the game. Check out the [custom sprite maker for cv2r](https://cv2r.herokuapp.com/sprite-maker) that streamlines the process of creating sprites for Simon.
+* Pixel art work to create new sprites for the game. Check out the [custom sprite maker for cv2r](https://cv2r.kaelari.tech/sprite-maker) that streamlines the process of creating sprites for Simon.
 * Design of new game modes, patches, and logic settings
-* Additional documentation for the [How To Play](https://cv2r.herokuapp.com/doc) section
+* Additional documentation for the [How To Play](https://cv2r.kaelari.tech/doc) section
 * Videos showing off the game, how to play, and rando-specific strats
 
-If you want to contribute, hop into the `#cv2r-development` channel on the [CV2R discord](https://discord.gg/wFhkKCK) and propose your idea or ask how you can help out. 
+If you want to contribute, hop into the `#cv2r-development` channel on the [CV2R discord](https://discord.gg/wRrh5ZDrZz) and propose your idea or ask how you can help out. 
