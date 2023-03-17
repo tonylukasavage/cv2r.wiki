@@ -4,11 +4,11 @@ What's CV2R you ask? It's the Castlevania II: Simon's Quest Randomizer written b
 
 ## Play
 
-The easiest way to play is to go to [https://cv2r.herokuapp.com/](https://cv2r.herokuapp.com/) and get yourself a seed to play!
+The easiest way to play is to go to [https://cv2r.kaelari.tech/](https://cv2r.kaelari.tech/) and get yourself a seed to play!
 
 ## Discuss
 
-If you want to talk about CV2R, have a race, get some help with gameplay or development, make suggestions/requests, or report a bug, join us on the [CV2R discord](https://discord.gg/wFhkKCK)!
+If you want to talk about CV2R, have a race, get some help with gameplay or development, make suggestions/requests, or report a bug, join us on the [CV2R discord](https://discord.gg/wRrh5ZDrZz)!
 
 ## Contribute
 
